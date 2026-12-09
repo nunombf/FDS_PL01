@@ -1,0 +1,14 @@
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\obj\Debug\net10.0\PL01_EX05.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\obj\Debug\net10.0\PL01_EX05.AssemblyInfoInputs.cache
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\obj\Debug\net10.0\PL01_EX05.AssemblyInfo.cs
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\obj\Debug\net10.0\PL01_EX05.csproj.CoreCompileInputs.cache
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\bin\Debug\net10.0\PL01_EX05.exe
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\bin\Debug\net10.0\PL01_EX05.deps.json
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\bin\Debug\net10.0\PL01_EX05.runtimeconfig.json
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\bin\Debug\net10.0\PL01_EX05.dll
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\bin\Debug\net10.0\PL01_EX05.pdb
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\obj\Debug\net10.0\PL01_EX05.dll
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\obj\Debug\net10.0\refint\PL01_EX05.dll
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\obj\Debug\net10.0\PL01_EX05.pdb
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\obj\Debug\net10.0\PL01_EX05.genruntimeconfig.cache
+C:\Users\nunom\Desktop\ISTEC\FDS\PL01_EX05\PL01_EX05\obj\Debug\net10.0\ref\PL01_EX05.dll
