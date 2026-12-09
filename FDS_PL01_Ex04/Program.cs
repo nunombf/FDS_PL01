@@ -1,7 +1,7 @@
 ﻿Console.WriteLine("Insira a opção:\n 1 - Computador\n 2 - Portátil\n 3 - Impressora ");
 if(!int.TryParse(Console.ReadLine(), out int opcao))
 {
-    Console.WriteLine("Valor inválido, insira um número inteiro (1 a 3)");
+    Console.WriteLine("Valor inválido, insira uma opção de 1 a 3");
     return;
 }
 
@@ -17,6 +17,9 @@ switch(opcao)
         Console.WriteLine("3 -Impressora");
         break;
     default:
-        Console.WriteLine("Valor inválido, insira um número inteiro (1 a 3)");
+        Console.WriteLine("Valor inválido, insira uma opção de 1 a 3");
         break;
 }
+
+
+// Testes pedicdos no enunciado do exercicio concluidos com sucesso.
