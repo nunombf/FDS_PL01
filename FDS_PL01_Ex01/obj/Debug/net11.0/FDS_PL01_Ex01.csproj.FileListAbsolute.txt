@@ -1,0 +1,16 @@
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\bin\Debug\net11.0\FDS_PL01_Ex01.exe
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\bin\Debug\net11.0\FDS_PL01_Ex01.deps.json
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\bin\Debug\net11.0\FDS_PL01_Ex01.runtimeconfig.json
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\bin\Debug\net11.0\FDS_PL01_Ex01.runtimeconfig.dev.json
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\bin\Debug\net11.0\FDS_PL01_Ex01.dll
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\bin\Debug\net11.0\FDS_PL01_Ex01.pdb
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\FDS_PL01_Ex01.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\FDS_PL01_Ex01.AssemblyInfoInputs.cache
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\FDS_PL01_Ex01.AssemblyInfo.cs
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\FDS_PL01_Ex01.csproj.CoreCompileInputs.cache
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\FDS_PL01_Ex01.dll
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\refint\FDS_PL01_Ex01.dll
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\FDS_PL01_Ex01.pdb
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\FDS_PL01_Ex01.genruntimeconfig.cache
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\ref\FDS_PL01_Ex01.dll
+C:\Users\pibe_\Desktop\ISTEC\FDS\PL01_NunoFerreira\FDS_PL01_Ex01\obj\Debug\net11.0\FDS_PL01.009F6CAD.Up2Date
